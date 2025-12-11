@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Онлайн-замовлення авторських тортів від Demi.LoveCake.">
+    <title>Замовити онлайн | Demi.LoveCake</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="img/cake_3373374.png">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="img/logo.jpg" alt="Лого Cake" class="logo-img">
+                </a>
+                <span class="logo-name">Demi.LoveCake</span>
+            </div>
+
+            <ul class="nav-links">
+                <li><a href="index.html">Головна</a></li>
+                <li><a href="about.html">Про мене</a></li>
+                <li><a href="menu.html">Мої тортики</a></li>
+                <li><a href="order.html" class="active">Замовити онлайн</a></li>
+                <li><a href="contacts.html">Контакти</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="page-wrapper">
+        <h1 class="page-title">🍰 Онлайн-замовлення</h1>
+
+        <section class="order-instructions">
+            <h2>Як зробити замовлення:</h2>
+            <ol>
+                <li>Оберіть бажаний смак і начинку з меню.</li>
+                <li>Вкажіть розмір або вагу торта.</li>
+                <li>Опишіть дизайн (можна прикріпити фото-ідею).</li>
+                <li>Напишіть дату, коли потрібен торт.</li>
+            </ol>
+            <p class="note">**Зверніть увагу:** Мінімальне замовлення від 1 кг. Термін виконання: 2-3 дні.</p>
+        </section>
+
+        <hr class="separator">
+
+        <section class="pickup-info">
+            <div class="info-block">
+                <i class="far fa-clock"></i>
+                <h3>Час самовивозу:</h3>
+                <p>До 30 хв (після узгодженого часу)</p>
+            </div>
+            <div class="info-block">
+                <i class="fas fa-map-marker-alt"></i>
+                <h3>Адреса самовивозу:</h3>
+                <p>Ляйнберга 3, Lviv, 79000</p>
+            </div>
+
+            <div class="map-container">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2572.818798013511!2d24.018995776366253!3d49.84586217148309!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x473add74961c3d8b%3A0xf9347ab9802c870!2z0LLRg9C70LjRhtGPINCb0Y_QudC90LHQtdGA0LPQsCwgMywg0JvRjNCy0ZbQsiwg0JvRjNCy0ZbQstGB0YzQutCwINC-0LHQu9Cw0YHRgtGMLCA3OTAwMA!5e0!3m2!1suk!2sua!4v1765482399342!5m2!1suk!2sua" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+        
+        <hr class="separator">
+
+        <section class="cake-selection">
+            <h2 class="section-title">Оберіть свій смак</h2>
+
+            <div class="order-cake-grid">
+                
+                <div class="order-cake-card" onclick="openOrderModal('Шоколад+вишня', 'Шоколадний бісквіт з шоколадним ганашем та вишнею', '700,00 ₴', 'img/black_cake.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/black_cake.jpg" alt="Торт Шоколад+вишня">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Шоколад+вишня</h3>
+                        <p class="cake-description">Шоколадний бісквіт з шоколадним ганашем та вишнею</p>
+                        <span class="cake-price">700,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Шоколад+маскарпоне', 'Шоколадно-кавовий бісквіт з маскарпоне', '850,00 ₴', 'img/cake2.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake2.jpg" alt="Торт Карамель+Горіх">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Шоколад+маскарпоне</h3>
+                        <p class="cake-description">Шоколадно-кавовий бісквіт з маскарпоне</p>
+                        <span class="cake-price">850,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                 <div class="order-cake-card" onclick="openOrderModal('Шоколад+карамель', 'Шоколадний бісквіт з прошарком солоної карамелі та шоколадним мусом', '720,00 ₴', 'img/cake3.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake3.jpg" alt="Торт Карамель+Горіх">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Шоколад+карамель</h3>
+                        <p class="cake-description">Шоколадний бісквіт з прошарком солоної карамелі та шоколадним мусом</p>
+                        <span class="cake-price">720,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Ваніль+полуниця', 'Ванільний бісквіт з вершковим кремом та полуницею', '780,00 ₴', 'img/cake4.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake4.jpg" alt="Ваніль+полуниця">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Ваніль+полуниця</h3>
+                        <p class="cake-description">Ванільний бісквіт з вершковим кремом та полуницею</p>
+                        <span class="cake-price">780,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Медовик', 'Медово-ванільні коржі зі сметанним кремом', '700,00 ₴', 'img/cake5.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake5.jpg" alt="Медовик">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Медовик</h3>
+                        <p class="cake-description">Медово-ванільні коржі зі сметанним кремом</p>
+                        <span class="cake-price">700,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                 <div class="order-cake-card" onclick="openOrderModal('Рафаело', 'Ванільний бісквіт з кремом «Рафаелло» (кокос + мигдаль)', '800,00 ₴', 'img/cake6.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake6.jpg" alt="Рафаело">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Рафаело</h3>
+                        <p class="cake-description">Ванільний бісквіт з кремом «Рафаелло» (кокос + мигдаль)</p>
+                        <span class="cake-price">800,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Ваніль+карамель', 'Бісквіт з фундуком і карамельним кремом', '850,00 ₴', 'img/cake7.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake7.jpg" alt="Ваніль+карамель">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Ваніль+карамель</h3>
+                        <p class="cake-description">Бісквіт з фундуком і карамельним кремом</p>
+                        <span class="cake-price">850,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Кокос+шоколад', 'Кокосовий бісквіт з кремом із білого шоколаду', '900,00 ₴', 'img/cake8.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake8.jpg" alt="Кокос+шоколад">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Кокос+шоколад</h3>
+                        <p class="cake-description">Кокосовий бісквіт з кремом із білого шоколаду</p>
+                        <span class="cake-price">900,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Лимонний', 'Лимонний бісквіт з лимонним курдом та крем-чізом', '750,00 ₴', 'img/cake9.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake9.jpg" alt="Лимонний">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Лимонний</h3>
+                        <p class="cake-description">Лимонний бісквіт з лимонним курдом та крем-чізом</p>
+                        <span class="cake-price">750,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Полунична насолода', 'Ніжний бісквіт з вершковим кремом та свіжою полуницею', '850,00 ₴', 'img/cake10.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake10.jpg" alt="Полунична насолода">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Полунична насолода</h3>
+                        <p class="cake-description">Ніжний бісквіт з вершковим кремом та свіжою полуницею</p>
+                        <span class="cake-price">850,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Фісташка+малина', 'Фісташковий бісквіт з крем-чізом та малиною', '950,00 ₴', 'img/cake11.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake11.jpg" alt="Фісташка+малина">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Фісташка+малина</h3>
+                        <p class="cake-description">Фісташковий бісквіт з крем-чізом та малиною</p>
+                        <span class="cake-price">950,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+                <div class="order-cake-card" onclick="openOrderModal('Манго-кокос', 'Екзотичний крем з манго та кокосовим бісквітом', '950,00 ₴', 'img/cake12.jpg')">
+                    <div class="cake-image-container">
+                        <img src="img/cake12.jpg" alt="Манго-кокос">
+                    </div>
+                    <div class="cake-info">
+                        <h3 class="cake-name">Манго-кокос</h3>
+                        <p class="cake-description">Екзотичний крем з манго та кокосовим бісквітом</p>
+                        <span class="cake-price">950,00 ₴</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </div>
+
+
+            </div> 
+            </section>
+        
+    </div>
+
+    <div id="orderModal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" onclick="closeOrderModal()">×</span>
+            <div class="modal-body">
+                <img id="modalCakeImage" src="" alt="Торт" class="modal-cake-img">
+                <h3 id="modalCakeName">Назва торта</h3>
+                <p id="modalCakeDescription">Опис торта</p>
+                <p class="modal-price" id="modalCakePrice">Ціна</p>
+                
+                <form id="orderForm">
+                    <label for="size">Вага/Розмір (кг/шт):</label>
+                    <input type="text" id="size" name="size" placeholder="Наприклад: 2 кг або 12 шт" required>
+                    
+                    <label for="date">Дата, коли потрібен торт:</label>
+                    <input type="date" id="date" name="date" required>
+
+                    <label for="specialRequest">Особливий запит / Дизайн (з описом або посиланням на фото-ідею):</label>
+                    <textarea id="specialRequest" name="specialRequest" rows="4" placeholder="Наприклад: Оздобити свіжими ягодами, напис 'З Днем Народження!'"></textarea>
+
+                    <label for="customerName">Ваше Ім'я:</label>
+                    <input type="text" id="customerName" name="customerName" required>
+
+                    <label for="customerPhone">Телефон для зв'язку:</label>
+                    <input type="tel" id="customerPhone" name="customerPhone" placeholder="+380XXXXXXXXX" required>
+
+                    <button type="submit" class="btn order-submit-btn">Замовити</button>
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        <div class="footer-content">
+            <p>© 2025 Demi.LoveCake. Всі права захищені.</p>
+        </div>
+    </footer>
+
+    <script>
+        const orderModal = document.getElementById('orderModal');
+        const orderForm = document.getElementById('orderForm');
+
+        function openOrderModal(name, description, price, imagePath) {
+            document.getElementById('modalCakeName').textContent = name;
+            document.getElementById('modalCakeDescription').textContent = description;
+            document.getElementById('modalCakePrice').textContent = price;
+            document.getElementById('modalCakeImage').src = imagePath.replace('_small', ''); 
+            orderModal.style.display = 'block';
+            document.body.style.overflow = 'hidden'; 
+        }
+
+        function closeOrderModal() {
+            orderModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        window.onclick = function(event) {
+            if (event.target == orderModal) {
+                closeOrderModal();
+            }
+        }
+
+        // Обробка форми замовлення
+        orderForm.addEventListener('submit', function(e) {
+            e.preventDefault(); 
+            
+            const cakeName = document.getElementById('modalCakeName').textContent;
+            const customerName = document.getElementById('customerName').value;
+            
+            closeOrderModal(); 
+            const confirmOrder = confirm("Ваше замовлення на торт '" + cakeName + "' буде надіслано. Хочете підтвердити?");
+
+            if (confirmOrder) {
+                alert("Дякуємо, " + customerName + "! Ваше замовлення прийнято! Ми зв'яжемося з Вами для узгодження деталей.");
+                orderForm.reset();
+            } else {
+                alert("Замовлення скасовано. Можна було б ще попрацювати над вибором!");
+            }
+        });
+    </script>
+</body>
+</html>

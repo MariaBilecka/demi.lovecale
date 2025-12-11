@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Авторські торти від Demi.LoveCake. Натуральні інгредієнти, ніжні смаки та унікальний дизайн.">
+    <title>Demi.LoveCake</title>
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <link rel="stylesheet" href="owlcarousel/owl.carousel.css">
+    <link rel="stylesheet" href="owlcarousel/owl.theme.default.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=Roboto+Mono:ital,wght@0,100..700;1,100..700&display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/png" href="img/cake_3373374.png">
+</head>
+<body>
+
+    <header>
+    <nav class="navbar">
+        <div class="logo">
+            <a href="index.html">
+                <img src="img/logo.jpg" alt="Лого Cake" class="logo-img">
+            </a>
+            <span class="logo-name">Demi.LoveCake</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Головна</a></li>
+            <li><a href="about.html">Про мене</a></li>
+            <li><a href="menu.html">Мої тортики</a></li>
+            <li><a href="order.html">Замовити онлайн</a></li>
+            <li><a href="contacts.html">Контакти</a></li>
+        </ul>
+    </nav>
+</header>
+
+    <div class="page-wrapper">
+        
+        <section class="main-banner">
+            <img src="img/завантаження.png" alt="Головний банер" class="banner-image">
+            <div class="banner-overlay">
+                <h1>Авторські торти від Demi.LoveCake</h1>
+                <p>Натуральні інгредієнти, ніжні смаки та унікальний дизайн.</p>
+                <a href="menu.html" class="btn">Переглянути меню</a>
+            </div>
+        </section>
+
+        <section class="feature-banners">
+            
+            <div class="feature-card">
+                <img src="img/cake.webp" alt="Зображення торта для замовлення" class="feature-img">
+                <a href="order.html" class="feature-btn">Замовити онлайн тут</a>
+            </div>
+
+            <div class="feature-card large-card">
+                <img src="img/фото олі.jpg" alt="Фото кондитерки" class="feature-img">
+                <a href="about.html" class="feature-btn">Познайомитись з кондитером</a>
+            </div>
+
+            <div class="feature-card">
+                <img src="img/cake_.webp" alt="Зображення торта для налаштування" class="feature-img">
+                <a href="contacts.html" class="feature-btn">Налаштуй свій торт під себе</a>
+            </div>
+
+        </section>
+        <hr class="separator">
+
+        <section class="cake-carousel-section">
+            <h2 class="section-title">Мої найкращі роботи</h2>
+            <div class="owl-carousel owl-theme">
+                <div class="item"><img src="img/black_cake.jpg" alt="Торт 1"></div>
+                <div class="item"><img src="img/cake10.jpg" alt="Торт 2"></div>
+                <div class="item"><img src="img/cake11.jpg" alt="Торт 3"></div>
+                <div class="item"><img src="img/cake12.jpg" alt="Торт 4"></div>
+                <div class="item"><img src="img/cake2.jpg" alt="Торт 5"></div>
+                <div class="item"><img src="img/cake3.jpg" alt="Торт 6"></div>
+                <div class="item"><img src="img/cake4.jpg" alt="Торт 7"></div>
+                <div class="item"><img src="img/cake5.jpg" alt="Торт 8"></div>
+                <div class="item"><img src="img/cake6.jpg" alt="Торт 9"></div>
+                <div class="item"><img src="img/cake7.jpg" alt="Торт 10"></div>
+                <div class="item"><img src="img/cake8.jpg" alt="Торт 11"></div>
+                <div class="item"><img src="img/cake9.jpg" alt="Торт 12"></div>
+            </div>
+        </section>
+        <footer>
+            <div class="footer-content">
+                <p>© 2025 Demi.LoveCake. Всі права захищені.</p>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/jquery.js"></script> 
+
+    <script src="owlcarousel/owl.carousel.js"></script>
+    
+    <script>
+        $(document).ready(function(){
+            $('.owl-carousel').owlCarousel({
+                loop:true,
+                margin:20,
+                nav:true,
+                dots: false,
+                responsive:{
+                    0:{
+                        items:1,
+                        nav: false
+                    },
+                    600:{
+                        items:3
+                    },
+                    1000:{
+                        items:4
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
